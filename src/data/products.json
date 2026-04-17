@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PRD-001",
+    "name": "Premium Chef's Knife Set",
+    "category": "Kitchen",
+    "price": 89.99,
+    "rating": 4.8,
+    "stock": 23,
+    "description": "Professional 5-piece stainless steel knife set with ergonomic handles and wooden block.",
+    "tags": ["cooking", "kitchen", "gift", "premium"]
+  },
+  {
+    "id": "PRD-002",
+    "name": "Artisan Bamboo Cutting Board",
+    "category": "Kitchen",
+    "price": 45.0,
+    "rating": 4.9,
+    "stock": 41,
+    "description": "Handcrafted bamboo cutting board with juice groove and easy-grip handles.",
+    "tags": ["cooking", "kitchen", "eco-friendly", "gift"]
+  },
+  {
+    "id": "PRD-003",
+    "name": "Smart Kitchen Scale",
+    "category": "Kitchen",
+    "price": 34.99,
+    "rating": 4.7,
+    "stock": 56,
+    "description": "Digital kitchen scale with nutritional data display and app connectivity.",
+    "tags": ["cooking", "smart", "health", "tech"]
+  },
+  {
+    "id": "PRD-004",
+    "name": "Waterproof Trail Jacket",
+    "category": "Outdoor",
+    "price": 79.99,
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Lightweight waterproof jacket with sealed seams and adjustable hood. Perfect for hiking.",
+    "tags": ["outdoor", "waterproof", "hiking", "jacket"]
+  },
+  {
+    "id": "PRD-005",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "category": "Electronics",
+    "price": 149.99,
+    "rating": 4.8,
+    "stock": 32,
+    "description": "Over-ear headphones with active noise cancellation, 30hr battery, and premium sound.",
+    "tags": ["electronics", "audio", "wireless", "premium"]
+  },
+  {
+    "id": "PRD-006",
+    "name": "Organic Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 29.99,
+    "rating": 4.5,
+    "stock": 120,
+    "description": "Soft organic cotton crew-neck t-shirt available in 8 colors. Sustainably made.",
+    "tags": ["clothing", "sustainable", "casual", "eco-friendly"]
+  },
+  {
+    "id": "PRD-007",
+    "name": "Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 59.99,
+    "rating": 4.7,
+    "stock": 45,
+    "description": "Compact waterproof speaker with 360° sound and 12-hour battery life.",
+    "tags": ["electronics", "audio", "portable", "waterproof"]
+  },
+  {
+    "id": "PRD-008",
+    "name": "Ergonomic Office Chair",
+    "category": "Furniture",
+    "price": 299.99,
+    "rating": 4.6,
+    "stock": 8,
+    "description": "Adjustable lumbar support, breathable mesh back, and 4D armrests for all-day comfort.",
+    "tags": ["office", "ergonomic", "furniture", "work"]
+  },
+  {
+    "id": "PRD-009",
+    "name": "Stainless Steel Water Bottle",
+    "category": "Outdoor",
+    "price": 24.99,
+    "rating": 4.9,
+    "stock": 200,
+    "description": "Double-wall insulated bottle keeps drinks cold 24hrs or hot 12hrs. BPA-free.",
+    "tags": ["outdoor", "eco-friendly", "hydration", "travel"]
+  },
+  {
+    "id": "PRD-010",
+    "name": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "price": 119.99,
+    "rating": 4.7,
+    "stock": 27,
+    "description": "RGB backlit mechanical keyboard with Cherry MX switches and aluminum frame.",
+    "tags": ["electronics", "gaming", "keyboard", "tech"]
+  },
+  {
+    "id": "PRD-011",
+    "name": "Yoga Mat Premium",
+    "category": "Fitness",
+    "price": 39.99,
+    "rating": 4.8,
+    "stock": 65,
+    "description": "Extra thick non-slip yoga mat with alignment lines and carrying strap.",
+    "tags": ["fitness", "yoga", "wellness", "exercise"]
+  },
+  {
+    "id": "PRD-012",
+    "name": "Leather Laptop Sleeve",
+    "category": "Accessories",
+    "price": 54.99,
+    "rating": 4.6,
+    "stock": 38,
+    "description": "Genuine leather sleeve fits 13-15 inch laptops. Slim design with magnetic closure.",
+    "tags": ["accessories", "laptop", "leather", "premium"]
+  }
+]

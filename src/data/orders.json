@@ -1,0 +1,36 @@
+[
+  {
+    "orderId": "ORD-2024-001",
+    "customerName": "John Doe",
+    "items": [
+      { "productId": "PRD-005", "name": "Wireless Noise-Cancelling Headphones", "quantity": 1, "price": 149.99 }
+    ],
+    "total": 149.99,
+    "status": "in_transit",
+    "estimatedDelivery": "2025-03-15",
+    "trackingNumber": "TRK-998877"
+  },
+  {
+    "orderId": "ORD-2024-002",
+    "customerName": "Jane Smith",
+    "items": [
+      { "productId": "PRD-001", "name": "Premium Chef's Knife Set", "quantity": 1, "price": 89.99 },
+      { "productId": "PRD-002", "name": "Artisan Bamboo Cutting Board", "quantity": 1, "price": 45.00 }
+    ],
+    "total": 134.99,
+    "status": "delivered",
+    "estimatedDelivery": "2025-02-28",
+    "trackingNumber": "TRK-112233"
+  },
+  {
+    "orderId": "ORD-2024-003",
+    "customerName": "Alex Johnson",
+    "items": [
+      { "productId": "PRD-008", "name": "Ergonomic Office Chair", "quantity": 1, "price": 299.99 }
+    ],
+    "total": 299.99,
+    "status": "processing",
+    "estimatedDelivery": "2025-03-20",
+    "trackingNumber": null
+  }
+]

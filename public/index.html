@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopMind AI — Smart Shopping Assistant</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-content">
+        <h1>🛒 ShopMind AI</h1>
+        <p>Your intelligent shopping assistant</p>
+      </div>
+      <button id="clear-btn" title="New conversation">✕</button>
+    </header>
+
+    <main class="chat-container" id="chat-container">
+      <div class="message assistant">
+        <div class="message-content">
+          <p>Hi! I'm <strong>ShopMind</strong>, your AI shopping assistant. I can help you:</p>
+          <ul>
+            <li>🔍 Find products — just describe what you need</li>
+            <li>💡 Get personalized recommendations</li>
+            <li>📊 Compare products side by side</li>
+            <li>📦 Track your order status</li>
+          </ul>
+          <p>What are you looking for today?</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Ask me anything about our products..."
+          autocomplete="off"
+        />
+        <button id="send-btn">Send</button>
+      </div>
+      <div class="suggestions">
+        <button class="suggestion" data-msg="I need a gift for someone who loves cooking">🎁 Gift ideas</button>
+        <button class="suggestion" data-msg="Show me electronics under $100">💻 Budget electronics</button>
+        <button class="suggestion" data-msg="Where is my order ORD-2024-001?">📦 Track order</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/chat.js"></script>
+</body>
+</html>
