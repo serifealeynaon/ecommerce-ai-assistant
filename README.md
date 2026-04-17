@@ -54,7 +54,7 @@ An intelligent e-commerce assistant that uses Large Language Models to provide n
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/ecommerce-ai-assistant.git
+git clone https://github.com/serifealeynaon/ecommerce-ai-assistant.git
 cd ecommerce-ai-assistant
 
 # Install dependencies
@@ -199,5 +199,5 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 <p align="center">
-  Built by <a href="https://github.com/YOUR_USERNAME">Your Name</a> — bridging e-commerce and AI.
+  Built by Serife ON — bridging e-commerce and AI.
 </p>
